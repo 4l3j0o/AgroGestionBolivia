@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AgroGestion.API/AgroGestion.API.csproj" />
+  <Project Path="AgroGestion.Application/AgroGestion.Application.csproj" />
+  <Project Path="AgroGestion.Domain/AgroGestion.Domain.csproj" />
+  <Project Path="AgroGestion.Infrastructure/AgroGestion.Infrastructure.csproj" />
+</Solution>
